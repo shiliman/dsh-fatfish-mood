@@ -1,0 +1,36 @@
+{
+  "name": "dsh-fatfish-mood",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "给肥鱼一份心情与精神状态层：18 种心情按文献参数影响 dsh-fatfish-endocrine 的激素；持续负面情绪累积负荷、敏化到阈值进入抑郁样/焦虑样/精神病样状态（示意，非诊断），可记保护措施对冲；只改语气不改规则。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "mood-hormone-map.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
+

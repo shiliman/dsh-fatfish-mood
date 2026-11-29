@@ -1,0 +1,374 @@
+[
+ {
+  "q": "emotion cortisol meta-analysis",
+  "ids": [
+   "28578301",
+   "39348746",
+   "34920399"
+  ],
+  "items": [
+   {
+    "pmid": "28578301",
+    "title": "Diurnal cortisol slopes and mental and physical health outcomes: A systematic review and meta-analysis.",
+    "journal": "Psychoneuroendocrinology",
+    "date": "2017 Sep",
+    "type": [
+     "Journal Article",
+     "Meta-Analysis",
+     "Systematic Review"
+    ]
+   },
+   {
+    "pmid": "39348746",
+    "title": "Effects of Ashwagandha (Withania Somnifera) on stress and anxiety: A systematic review and meta-analysis.",
+    "journal": "Explore (New York, N.Y.)",
+    "date": "2024 Nov-Dec",
+    "type": [
+     "Systematic Review",
+     "Journal Article",
+     "Meta-Analysis"
+    ]
+   },
+   {
+    "pmid": "34920399",
+    "title": "Cortisol and development of depression in adolescence and young adulthood - a systematic review and meta-analysis.",
+    "journal": "Psychoneuroendocrinology",
+    "date": "2022 Feb",
+    "type": [
+     "Journal Article",
+     "Meta-Analysis",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't",
+     "Systematic Review"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "anger testosterone challenge competition",
+  "ids": [
+   "29551966",
+   "24576686",
+   "22001872"
+  ],
+  "items": [
+   {
+    "pmid": "29551966",
+    "title": "Exogenous Testosterone Enhances the Reactivity to Social Provocation in Males.",
+    "journal": "Frontiers in behavioral neuroscience",
+    "date": "2018",
+    "type": [
+     "Journal Article"
+    ]
+   },
+   {
+    "pmid": "24576686",
+    "title": "Testosterone rapidly increases neural reactivity to threat in healthy men: a novel two-step pharmacological challenge paradigm.",
+    "journal": "Biological psychiatry",
+    "date": "2014 Aug 15",
+    "type": [
+     "Journal Article",
+     "Randomized Controlled Trial",
+     "Research Support, Non-U.S. Gov't"
+    ]
+   },
+   {
+    "pmid": "22001872",
+    "title": "Baby cries and nurturance affect testosterone in men.",
+    "journal": "Hormones and behavior",
+    "date": "2012 Jan",
+    "type": [
+     "Journal Article"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "oxytocin trust social closeness",
+  "ids": [
+   "31506582",
+   "41313193",
+   "21094657"
+  ],
+  "items": [
+   {
+    "pmid": "31506582",
+    "title": "Martial arts increase oxytocin production.",
+    "journal": "Scientific reports",
+    "date": "2019 Sep 10",
+    "type": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ]
+   },
+   {
+    "pmid": "41313193",
+    "title": "Oxytocin: a neglected hormone in pituitary disease - From function to the diagnosis of a deficiency, resulting clinical relevance, and potential treatment options in endocrinology.",
+    "journal": "Archives of endocrinology and metabolism",
+    "date": "2025 Nov 28",
+    "type": [
+     "Journal Article",
+     "Review"
+    ]
+   },
+   {
+    "pmid": "21094657",
+    "title": "Oxytocin response in a trust game and habituation of arousal.",
+    "journal": "Physiology & behavior",
+    "date": "2011 Feb 1",
+    "type": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "tryptophan depletion mood serotonin",
+  "ids": [
+   "26805875",
+   "11313078",
+   "15131521"
+  ],
+  "items": [
+   {
+    "pmid": "26805875",
+    "title": "Influence of Tryptophan and Serotonin on Mood and Cognition with a Possible Role of the Gut-Brain Axis.",
+    "journal": "Nutrients",
+    "date": "2016 Jan 20",
+    "type": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ]
+   },
+   {
+    "pmid": "11313078",
+    "title": "The effects of tryptophan depletion on mood and psychiatric symptoms.",
+    "journal": "Journal of affective disorders",
+    "date": "2001 May",
+    "type": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ]
+   },
+   {
+    "pmid": "15131521",
+    "title": "Tryptophan depletion, serotonin, and depression: where do we stand?",
+    "journal": "Psychopharmacology bulletin",
+    "date": "2003",
+    "type": [
+     "Journal Article",
+     "Review"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "positive affect cortisol diurnal slope",
+  "ids": [
+   "32153385",
+   "35075226",
+   "29351368"
+  ],
+  "items": [
+   {
+    "pmid": "32153385",
+    "title": "Diurnal Cortisol Slope Mediates the Association Between Affect and Memory Retrieval in Older Adults With Mild Cognitive Impairment: A Path-Analytical Study.",
+    "journal": "Frontiers in aging neuroscience",
+    "date": "2020",
+    "type": [
+     "Journal Article"
+    ]
+   },
+   {
+    "pmid": "35075226",
+    "title": "A 14-day ecological momentary assessment study on whether resilience and early family risk moderate daily stress and affect on cortisol diurnal slope.",
+    "journal": "Scientific reports",
+    "date": "2022 Jan 24",
+    "type": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ]
+   },
+   {
+    "pmid": "29351368",
+    "title": "Benefit finding and diurnal cortisol after prostate cancer: The mediating role of positive affect.",
+    "journal": "Psycho-oncology",
+    "date": "2018 Apr",
+    "type": [
+     "Journal Article",
+     "Research Support, N.I.H., Extramural",
+     "Research Support, Non-U.S. Gov't"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "loneliness cortisol inflammation",
+  "ids": [
+   "36035021",
+   "29152761",
+   "36042095"
+  ],
+  "items": [
+   {
+    "pmid": "36035021",
+    "title": "Editorial: Endocrinology of loneliness and social isolation.",
+    "journal": "Frontiers in behavioral neuroscience",
+    "date": "2022",
+    "type": [
+     "Editorial"
+    ]
+   },
+   {
+    "pmid": "29152761",
+    "title": "Loneliness and acute stress reactivity: A systematic review of psychophysiological studies.",
+    "journal": "Psychophysiology",
+    "date": "2018 May",
+    "type": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Systematic Review"
+    ]
+   },
+   {
+    "pmid": "36042095",
+    "title": "Impact of a Mindfulness-Based Stress Reduction Program on Psychological Well-Being, Cortisol, and Inflammation in Women Veterans.",
+    "journal": "Journal of general internal medicine",
+    "date": "2022 Sep",
+    "type": [
+     "Journal Article",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ]
+   }
+  ]
+ },
+ {
+  "q": "anxiety noradrenaline arousal physiological",
+  "ids": [
+   "1356551",
+   "12377295",
+   "41279575"
+  ],
+  "items": [
+   {
+    "pmid": "1356551",
+    "title": "Caffeine and the central nervous system: mechanisms of action, biochemical, metabolic and psychostimulant effects.",
+    "journal": "Brain research. Brain research reviews",
+    "date": "1992 May-Aug",
+    "type": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ]
+   },
+   {
+    "pmid": "12377295",
+    "title": "Hypothalamic-pituitary-adrenal axis, neuroendocrine factors and stress.",
+    "journal": "Journal of psychosomatic research",
+    "date": "2002 Oct",
+    "type": [
+     "Journal Article",
+     "Review"
+    ]
+   },
+   {
+    "pmid": "41279575",
+    "title": "Noradrenergic Modulation of an Amygdalo-thalamic Circuit.",
+    "journal": "bioRxiv : the preprint server for biology",
+    "date": "2025 Oct 14",
+    "type": [
+     "Journal Article",
+     "Preprint"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "endorphin pleasure exercise mood",
+  "ids": [
+   "31855381",
+   "40507987",
+   "37255578"
+  ],
+  "items": [
+   {
+    "pmid": "31855381",
+    "title": "Mu Receptors.",
+    "journal": "",
+    "date": "2026 Jan",
+    "type": [
+     "Study Guide"
+    ]
+   },
+   {
+    "pmid": "40507987",
+    "title": "Cortisol and β-Endorphin Responses During a Two-Month Exercise Training Program in Patients with an Opioid Use Disorder and on a Substitution Treatment.",
+    "journal": "International journal of molecular sciences",
+    "date": "2025 May 28",
+    "type": [
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ]
+   },
+   {
+    "pmid": "37255578",
+    "title": "The Impacts of Supervised Exercise Intervention on Tobacco Withdrawal Symptoms.",
+    "journal": "Tobacco use insights",
+    "date": "2023",
+    "type": [
+     "Journal Article"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "sadness cytokine inflammation sickness behavior",
+  "ids": [],
+  "items": []
+ },
+ {
+  "q": "music mood hormone cortisol",
+  "ids": [
+   "23541122",
+   "26424362",
+   "9237092"
+  ],
+  "items": [
+   {
+    "pmid": "23541122",
+    "title": "The neurochemistry of music.",
+    "journal": "Trends in cognitive sciences",
+    "date": "2013 Apr",
+    "type": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ]
+   },
+   {
+    "pmid": "26424362",
+    "title": "Coping with Work-Related Stress through Guided Imagery and Music (GIM): Randomized Controlled Trial.",
+    "journal": "Journal of music therapy",
+    "date": "2015 Fall",
+    "type": [
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ]
+   },
+   {
+    "pmid": "9237092",
+    "title": "Effects of guided imagery and music (GIM) therapy on mood and cortisol in healthy adults.",
+    "journal": "Health psychology : official journal of the Division of Health Psychology, American Psychological Association",
+    "date": "1997 Jul",
+    "type": [
+     "Clinical Trial",
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ]
+   }
+  ]
+ }
+]

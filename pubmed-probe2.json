@@ -1,0 +1,316 @@
+[
+  {
+    "name": "allostatic load chronic stress depression",
+    "term": "\"allostatic load\"[MeSH] AND depression AND (meta-analysis[pt] OR review[pt])",
+    "count": 0,
+    "items": []
+  },
+  {
+    "name": "hpa axis cortisol resistance depression",
+    "term": "cortisol resistance depression HPA axis",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "37252156",
+        "title": "Chronic stress, neuroinflammation, and depression: an overview of pathophysiological mechanisms and emerging anti-inflammatories.",
+        "journal": "Frontiers in psychiatry",
+        "year": "2023",
+        "type": "Journal Article,Review"
+      },
+      {
+        "pmid": "27750377",
+        "title": "Cortisol dysregulation: the bidirectional link between stress, depression, and type 2 diabetes mellitus.",
+        "journal": "Annals of the New York Academy of Sciences",
+        "year": "2017",
+        "type": "Journal Article,Review,Research Support, N.I.H., Extramural"
+      },
+      {
+        "pmid": "15728214",
+        "title": "On the interactions of the hypothalamic-pituitary-adrenal (HPA) axis and sleep: normal HPA axis activity and circadian rhythm, exemplary sleep disorders.",
+        "journal": "The Journal of clinical endocrinology and metabolism",
+        "year": "2005",
+        "type": "Journal Article,Research Support, N.I.H., Extramural,Research Support, Non-U.S. Gov't,Research Support, U.S. Gov't, P.H.S.,Review"
+      }
+    ]
+  },
+  {
+    "name": "dopamine hypothesis schizophrenia",
+    "term": "dopamine hypothesis schizophrenia (review[pt] OR meta-analysis[pt])",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "19325164",
+        "title": "The dopamine hypothesis of schizophrenia: version III--the final common pathway.",
+        "journal": "Schizophrenia bulletin",
+        "year": "2009",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't,Review"
+      },
+      {
+        "pmid": "24315522",
+        "title": "Schizophrenia: an integrated sociodevelopmental-cognitive model.",
+        "journal": "Lancet (London, England)",
+        "year": "2014",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't,Review"
+      },
+      {
+        "pmid": "30621912",
+        "title": "Schizophrenia, Dopamine and the Striatum: From Biology to Symptoms.",
+        "journal": "Trends in neurosciences",
+        "year": "2019",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't,Review"
+      }
+    ]
+  },
+  {
+    "name": "inflammation cytokines depression meta",
+    "term": "inflammation cytokines depression meta-analysis",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "39089535",
+        "title": "Sex differences in the inflammation-depression link: A systematic review and meta-analysis.",
+        "journal": "Brain, behavior, and immunity",
+        "year": "2024",
+        "type": "Journal Article,Meta-Analysis,Systematic Review"
+      },
+      {
+        "pmid": "28863392",
+        "title": "Mindfulness mediates the physiological markers of stress: Systematic review and meta-analysis.",
+        "journal": "Journal of psychiatric research",
+        "year": "2017",
+        "type": "Journal Article,Meta-Analysis,Systematic Review"
+      },
+      {
+        "pmid": "32113908",
+        "title": "Inflammatory markers in depression: A meta-analysis of mean differences and variability in 5,166 patients and 5,083 controls.",
+        "journal": "Brain, behavior, and immunity",
+        "year": "2020",
+        "type": "Journal Article,Meta-Analysis,Research Support, Non-U.S. Gov't,Review"
+      }
+    ]
+  },
+  {
+    "name": "resilience protective factors depression",
+    "term": "resilience protective factors depression (meta-analysis[pt] OR systematic review)",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "28942803",
+        "title": "Systematic Review of Universal Resilience-Focused Interventions Targeting Child and Adolescent Mental Health in the School Setting.",
+        "journal": "Journal of the American Academy of Child and Adolescent Psychiatry",
+        "year": "2017",
+        "type": "Journal Article,Systematic Review"
+      },
+      {
+        "pmid": "33257490",
+        "title": "Quality of life in adults with multiple sclerosis: a systematic review.",
+        "journal": "BMJ open",
+        "year": "2020",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't,Systematic Review"
+      },
+      {
+        "pmid": "30673066",
+        "title": "Assessment of Bidirectional Relationships Between Physical Activity and Depression Among Adults: A 2-Sample Mendelian Randomization Study.",
+        "journal": "JAMA psychiatry",
+        "year": "2019",
+        "type": "Journal Article,Meta-Analysis,Research Support, N.I.H., Extramural,Research Support, Non-U.S. Gov't"
+      }
+    ]
+  },
+  {
+    "name": "emotion differentiation granularity",
+    "term": "emotion differentiation granularity",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "28035675",
+        "title": "Annual Research Review: On the relations among self-regulation, self-control, executive functioning, effortful control, cognitive control, impulsivity, risk-taking, and inhibition for developmental psychopathology.",
+        "journal": "Journal of child psychology and psychiatry, and allied disciplines",
+        "year": "2017",
+        "type": "Journal Article,Review"
+      },
+      {
+        "pmid": "29688128",
+        "title": "Emotion differentiation dissected: between-category, within-category, and integral emotion differentiation, and their relation to well-being.",
+        "journal": "Cognition & emotion",
+        "year": "2019",
+        "type": "Journal Article,Meta-Analysis,Research Support, Non-U.S. Gov't"
+      },
+      {
+        "pmid": "34539489",
+        "title": "Emotion Differentiation in Current and Remitted Major Depressive Disorder.",
+        "journal": "Frontiers in psychology",
+        "year": "2021",
+        "type": "Journal Article"
+      }
+    ]
+  },
+  {
+    "name": "chronic stress sensitization psychosis",
+    "term": "stress sensitization psychosis schizophrenia",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "24315522",
+        "title": "Schizophrenia: an integrated sociodevelopmental-cognitive model.",
+        "journal": "Lancet (London, England)",
+        "year": "2014",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't,Review"
+      },
+      {
+        "pmid": "27720198",
+        "title": "The Role of Genes, Stress, and Dopamine in the Development of Schizophrenia.",
+        "journal": "Biological psychiatry",
+        "year": "2017",
+        "type": "Journal Article,Review,Research Support, Non-U.S. Gov't"
+      },
+      {
+        "pmid": "17584979",
+        "title": "Stress sensitization in schizophrenia.",
+        "journal": "Annals of the New York Academy of Sciences",
+        "year": "2007",
+        "type": "Journal Article,Review"
+      }
+    ]
+  },
+  {
+    "name": "bdnf stress depression",
+    "term": "BDNF stress depression (review[pt] OR meta-analysis[pt])",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "31005627",
+        "title": "Stress, epigenetics and depression: A systematic review.",
+        "journal": "Neuroscience and biobehavioral reviews",
+        "year": "2019",
+        "type": "Journal Article,Systematic Review"
+      },
+      {
+        "pmid": "33144709",
+        "title": "Diet and depression: exploring the biological mechanisms of action.",
+        "journal": "Molecular psychiatry",
+        "year": "2021",
+        "type": "Journal Article,Review"
+      },
+      {
+        "pmid": "31586447",
+        "title": "Physical activity and depression: Towards understanding the antidepressant mechanisms of physical activity.",
+        "journal": "Neuroscience and biobehavioral reviews",
+        "year": "2019",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't,Review"
+      }
+    ]
+  },
+  {
+    "name": "sleep deprivation cortisol mood",
+    "term": "sleep deprivation cortisol mood",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "16416332",
+        "title": "Effect of creatine supplementation and sleep deprivation, with mild exercise, on cognitive and psychomotor performance, mood state, and plasma concentrations of catecholamines and cortisol.",
+        "journal": "Psychopharmacology",
+        "year": "2006",
+        "type": "Clinical Trial,Journal Article,Research Support, Non-U.S. Gov't"
+      },
+      {
+        "pmid": "17046034",
+        "title": "Creatine supplementation, sleep deprivation, cortisol, melatonin and behavior.",
+        "journal": "Physiology & behavior",
+        "year": "2007",
+        "type": "Journal Article,Randomized Controlled Trial"
+      },
+      {
+        "pmid": "35659073",
+        "title": "The Effects of Insomnia and Sleep Loss on Cardiovascular Disease.",
+        "journal": "Sleep medicine clinics",
+        "year": "2022",
+        "type": "Journal Article,Review"
+      }
+    ]
+  },
+  {
+    "name": "social support cortisol buffering",
+    "term": "social support cortisol stress buffering",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "14675803",
+        "title": "Social support and oxytocin interact to suppress cortisol and subjective responses to psychosocial stress.",
+        "journal": "Biological psychiatry",
+        "year": "2003",
+        "type": "Clinical Trial,Comparative Study,Journal Article,Randomized Controlled Trial,Research Support, Non-U.S. Gov't"
+      },
+      {
+        "pmid": "38623810",
+        "title": "Chronic stress, social support, and symptoms at midlife. Is there a buffering effect?",
+        "journal": "American journal of biological anthropology",
+        "year": "2024",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't"
+      },
+      {
+        "pmid": "23603443",
+        "title": "Psychobiology of social support: the social dimension of stress buffering.",
+        "journal": "Restorative neurology and neuroscience",
+        "year": "2014",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't,Review"
+      }
+    ]
+  },
+  {
+    "name": "anxiety disorder hpa axis meta",
+    "term": "anxiety disorder HPA axis cortisol meta-analysis",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "28012291",
+        "title": "Cortisol stress reactivity across psychiatric disorders: A systematic review and meta-analysis.",
+        "journal": "Psychoneuroendocrinology",
+        "year": "2017",
+        "type": "Journal Article,Meta-Analysis,Systematic Review"
+      },
+      {
+        "pmid": "28273494",
+        "title": "Cortisol as a predictor of psychological therapy response in anxiety disorders-Systematic review and meta-analysis.",
+        "journal": "Journal of anxiety disorders",
+        "year": "2017",
+        "type": "Journal Article,Meta-Analysis,Systematic Review"
+      },
+      {
+        "pmid": "37401356",
+        "title": "Cortisol response to traumatic stress to predict PTSD symptom development - a systematic review and meta-analysis of experimental studies.",
+        "journal": "European journal of psychotraumatology",
+        "year": "2023",
+        "type": "Meta-Analysis,Systematic Review,Journal Article"
+      }
+    ]
+  },
+  {
+    "name": "burnout cortisol meta",
+    "term": "burnout cortisol (meta-analysis[pt] OR systematic review[pt])",
+    "count": 3,
+    "items": [
+      {
+        "pmid": "24018996",
+        "title": "The medical perspective on burnout.",
+        "journal": "International journal of occupational medicine and environmental health",
+        "year": "2013",
+        "type": "Journal Article,Systematic Review"
+      },
+      {
+        "pmid": "22753184",
+        "title": "[Neuro-endocrine correlates of burnout].",
+        "journal": "Tijdschrift voor psychiatrie",
+        "year": "2012",
+        "type": "Journal Article,Meta-Analysis,Systematic Review"
+      },
+      {
+        "pmid": "19022335",
+        "title": "Cortisol awakening response and psychosocial factors: a systematic review and meta-analysis.",
+        "journal": "Biological psychology",
+        "year": "2009",
+        "type": "Journal Article,Research Support, Non-U.S. Gov't,Systematic Review"
+      }
+    ]
+  }
+]

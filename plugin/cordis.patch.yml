@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-fatfish-mood
+      name: dsh-fatfish-mood
+      config:
+        injectPrompt: false
+        route: /fatfish-mood

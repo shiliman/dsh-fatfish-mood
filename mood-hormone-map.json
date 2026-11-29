@@ -1,0 +1,149 @@
+{
+  "version": 2,
+  "updated": "2026-11-29",
+  "note": "18 种心情。delta 是满强度时的激素偏移（点），tauSec 是平滑时间常数，grade 是证据等级（A=meta/RCT 直接支持，B=单项实验，C=机制推断/邻近外推）。loadRate 是情绪持续时的负荷累积速率（点/小时，负性为正）。全部为模拟参数，不是临床阈值。",
+  "emotions": [
+    {
+      "id": "calm", "label": "平静", "en": "calm", "quadrant": "low+", "valence": 0.6, "arousal": 0.2, "loadRate": -4,
+      "effects": [],
+      "why": "参照状态：不拉激素，作为回落基线。"
+    },
+    {
+      "id": "content", "label": "满足", "en": "content", "quadrant": "low+", "valence": 0.7, "arousal": 0.25, "loadRate": -3,
+      "effects": [
+        { "hormone": "cortisol", "delta": -3, "tauSec": 600, "grade": "C", "refs": ["28578301"], "why": "正性情绪与更陡的日间皮质醇斜率相关，方向外推。" }
+      ],
+      "why": "放松、踏实。"
+    },
+    {
+      "id": "drowsy", "label": "困倦", "en": "drowsy", "quadrant": "low+", "valence": 0.2, "arousal": 0.1, "loadRate": -3,
+      "effects": [
+        { "hormone": "cortisol", "delta": -2, "tauSec": 600, "grade": "C", "refs": ["17046034"], "why": "睡眠剥夺研究反证：睡眠恢复后皮质醇下降。" },
+        { "hormone": "melatonin", "delta": 3, "tauSec": 300, "grade": "C", "refs": ["17046034"], "why": "困倦与褪黑素同向。" }
+      ],
+      "why": "困但放松，和疲惫（耗竭）区分。"
+    },
+    {
+      "id": "affectionate", "label": "亲密", "en": "affectionate", "quadrant": "low+", "valence": 0.8, "arousal": 0.3, "loadRate": -4,
+      "effects": [
+        { "hormone": "testosterone", "delta": -4, "tauSec": 600, "grade": "B", "refs": ["22001872"], "why": "照料/亲密情境下睾酮下降。" },
+        { "hormone": "cortisol", "delta": -5, "tauSec": 600, "grade": "C", "refs": ["14675803"], "why": "社会支持与催产素抑制皮质醇应激反应。" },
+        { "hormone": "progesterone", "delta": 2, "tauSec": 900, "grade": "C", "refs": [], "why": "亲密/安抚情境下的弱效应，机制推断。" }
+      ],
+      "why": "原 close，改名为亲密。"
+    },
+    {
+      "id": "happy", "label": "开心", "en": "happy", "quadrant": "high+", "valence": 0.8, "arousal": 0.6, "loadRate": -3,
+      "effects": [
+        { "hormone": "cortisol", "delta": -4, "tauSec": 600, "grade": "B", "refs": ["28578301", "32153385"], "why": "正性情绪与更低皮质醇/更陡斜率。" }
+      ],
+      "why": "轻快、愉悦。"
+    },
+    {
+      "id": "excited", "label": "兴奋", "en": "excited", "quadrant": "high+", "valence": 0.7, "arousal": 0.85, "loadRate": -1,
+      "effects": [
+        { "hormone": "epinephrine", "delta": 8, "tauSec": 60, "grade": "B", "refs": ["1356551"], "why": "高唤醒状态交感激活。" },
+        { "hormone": "cortisol", "delta": 2, "tauSec": 300, "grade": "C", "refs": [], "why": "高唤醒的弱 HPA 激活。" }
+      ],
+      "why": "高唤醒正性：有代价（loadRate 不为负太多）。"
+    },
+    {
+      "id": "proud", "label": "自豪", "en": "proud", "quadrant": "high+", "valence": 0.75, "arousal": 0.55, "loadRate": -2,
+      "effects": [
+        { "hormone": "testosterone", "delta": 2, "tauSec": 600, "grade": "C", "refs": ["29551966"], "why": "支配/地位线索与睾酮的弱关联，方向外推。" },
+        { "hormone": "cortisol", "delta": -2, "tauSec": 600, "grade": "C", "refs": [], "why": "自我评价正性，弱降低应激。" }
+      ],
+      "why": "自我评价正性。"
+    },
+    {
+      "id": "eager", "label": "期待", "en": "eager", "quadrant": "high+", "valence": 0.5, "arousal": 0.7, "loadRate": 1,
+      "effects": [
+        { "hormone": "epinephrine", "delta": 4, "tauSec": 120, "grade": "C", "refs": [], "why": "目标导向的唤醒。" },
+        { "hormone": "cortisol", "delta": 2, "tauSec": 300, "grade": "C", "refs": [], "why": "预期性 HPA 激活。" }
+      ],
+      "why": "目标导向的紧张-正性。"
+    },
+    {
+      "id": "sad", "label": "难过", "en": "sad", "quadrant": "low-", "valence": -0.7, "arousal": 0.25, "loadRate": 3,
+      "effects": [
+        { "hormone": "cortisol", "delta": 6, "tauSec": 900, "grade": "B", "refs": ["34920399", "28578301"], "why": "抑郁与皮质醇升高/斜率变平。" },
+        { "hormone": "t4", "delta": -2, "tauSec": 900, "grade": "C", "refs": [], "why": "低 T3/T4 综合征方向外推，证据弱。" }
+      ],
+      "why": "低落。"
+    },
+    {
+      "id": "lonely", "label": "孤独", "en": "lonely", "quadrant": "low-", "valence": -0.6, "arousal": 0.3, "loadRate": 3,
+      "effects": [
+        { "hormone": "cortisol", "delta": 5, "tauSec": 900, "grade": "B", "refs": ["29152761"], "why": "孤独与急性应激反应增强的系统综述。" }
+      ],
+      "why": "社会连接缺失，独立一条。"
+    },
+    {
+      "id": "tired", "label": "疲惫", "en": "tired", "quadrant": "low-", "valence": -0.4, "arousal": 0.15, "loadRate": 2,
+      "effects": [
+        { "hormone": "cortisol", "delta": -5, "tauSec": 600, "grade": "C", "refs": [], "why": "耗竭状态的皮质醇钝化，方向有争议，保守给 C。" },
+        { "hormone": "epinephrine", "delta": -5, "tauSec": 120, "grade": "C", "refs": [], "why": "交感张力下降。" },
+        { "hormone": "leptin", "delta": 2, "tauSec": 900, "grade": "C", "refs": [], "why": "能量耗竭与饱腹信号变化的弱证据。" }
+      ],
+      "why": "耗竭；burnout 的皮质醇 meta 未取到，全部 C。"
+    },
+    {
+      "id": "bored", "label": "无聊", "en": "bored", "quadrant": "low-", "valence": -0.3, "arousal": 0.2, "loadRate": 1,
+      "effects": [
+        { "hormone": "cortisol", "delta": 2, "tauSec": 600, "grade": "C", "refs": [], "why": "低唤醒负性的弱应激。" }
+      ],
+      "why": "低唤醒低效价。"
+    },
+    {
+      "id": "anxious", "label": "焦虑", "en": "anxious", "quadrant": "high-", "valence": -0.6, "arousal": 0.8, "loadRate": 6,
+      "effects": [
+        { "hormone": "crh", "delta": 6, "tauSec": 120, "grade": "A", "refs": ["12377295"], "why": "HPA 轴与应激的经典综述：CRH 为首个环节。" },
+        { "hormone": "acth", "delta": 5, "tauSec": 120, "grade": "A", "refs": ["12377295"], "why": "同上，ACTH 随 CRH 上升。" },
+        { "hormone": "cortisol", "delta": 10, "tauSec": 300, "grade": "A", "refs": ["12377295", "28578301"], "why": "焦虑与皮质醇应激反应增强。" },
+        { "hormone": "epinephrine", "delta": 8, "tauSec": 60, "grade": "B", "refs": ["1356551"], "why": "交感-肾上腺髓质激活。" }
+      ],
+      "why": "高唤醒负性。"
+    },
+    {
+      "id": "angry", "label": "生气", "en": "angry", "quadrant": "high-", "valence": -0.7, "arousal": 0.85, "loadRate": 5,
+      "effects": [
+        { "hormone": "testosterone", "delta": 5, "tauSec": 300, "grade": "B", "refs": ["29551966", "24576686"], "why": "外源睾酮增强对社会挑衅的反应；睾酮快速提高威胁相关神经反应。" },
+        { "hormone": "epinephrine", "delta": 7, "tauSec": 60, "grade": "C", "refs": [], "why": "愤怒的交感激活，未取到直接文献，保守 C。" },
+        { "hormone": "cortisol", "delta": 6, "tauSec": 300, "grade": "C", "refs": [], "why": "愤怒的 HPA 反应方向不一，保守 C。" }
+      ],
+      "why": "高唤醒负性。"
+    },
+    {
+      "id": "frustrated", "label": "烦躁", "en": "frustrated", "quadrant": "high-", "valence": -0.6, "arousal": 0.7, "loadRate": 5,
+      "effects": [
+        { "hormone": "epinephrine", "delta": 5, "tauSec": 120, "grade": "C", "refs": [], "why": "目标受阻的交感激活。" },
+        { "hormone": "cortisol", "delta": 4, "tauSec": 600, "grade": "C", "refs": [], "why": "挫败的 HPA 反应，弱证据。" }
+      ],
+      "why": "目标受阻。"
+    },
+    {
+      "id": "guilty", "label": "内疚", "en": "guilty", "quadrant": "low-", "valence": -0.65, "arousal": 0.4, "loadRate": 4,
+      "effects": [
+        { "hormone": "cortisol", "delta": 4, "tauSec": 600, "grade": "C", "refs": [], "why": "自我责备的应激，机制推断。" }
+      ],
+      "why": "自我责备。"
+    },
+    {
+      "id": "ashamed", "label": "羞耻", "en": "ashamed", "quadrant": "high-", "valence": -0.75, "arousal": 0.6, "loadRate": 4,
+      "effects": [
+        { "hormone": "cortisol", "delta": 5, "tauSec": 600, "grade": "C", "refs": [], "why": "社会评价威胁的 HPA 反应。" },
+        { "hormone": "testosterone", "delta": -2, "tauSec": 600, "grade": "C", "refs": [], "why": "地位受威胁时睾酮下降的弱证据。" }
+      ],
+      "why": "社会评价威胁。"
+    },
+    {
+      "id": "overwhelmed", "label": "崩溃", "en": "overwhelmed", "quadrant": "high-", "valence": -0.8, "arousal": 0.9, "loadRate": 7,
+      "effects": [
+        { "hormone": "epinephrine", "delta": 6, "tauSec": 60, "grade": "C", "refs": [], "why": "应对资源耗尽的交感激活。" },
+        { "hormone": "cortisol", "delta": 6, "tauSec": 300, "grade": "C", "refs": ["37252156"], "why": "慢性压力与 HPA 失调的综述方向。" },
+        { "hormone": "crh", "delta": 4, "tauSec": 120, "grade": "C", "refs": [], "why": "HPA 上游激活。" }
+      ],
+      "why": "超出应对能力，负荷增速最高。"
+    }
+  ]
+}
