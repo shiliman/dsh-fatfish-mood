@@ -121,12 +121,12 @@ plugin_manager remove_bundle target=dsh-fatfish-mood
 
 18 种心情（四个象限各 4 个 + 内疚/羞愧）：calm、content、drowsy、affectionate、happy、excited、proud、eager、sad、lonely、tired、bored、anxious、angry、frustrated、guilty、ashamed、overwhelmed。
 
-**累积负荷**：`load += loadRate(mood) * intensity/100 * (1 - protect/200) * dt/3600`，6 小时无输入时按 τ=21600s 回落到 0。负性心情 rate 3–7 / 小时，正性 −1 ~ −4。
+**累积负荷**：`load += loadRate(mood) * intensity/100 * (1 - protect/200) * dt/3600`，24 小时无输入时按 τ=86400s 回落。负性心情 rate 3–7 / 小时，正性 −1 ~ −4。
 
 **精神状态**（三档，全部标「示意」，不是诊断）：
-- 抑郁样：`load ≥ 65` 且近 60 分钟负性占比 ≥ 0.65；退回 `load < 45 且占比 < 0.35`
-- 焦虑样：`load ≥ 55` 且占比 ≥ 0.6；退回 `< 40`
-- 精神病样：`sensitization ≥ 75` 且 `load ≥ 80`；退回 `sens < 50 且 load < 55`
+- 抑郁样：`load ≥ 85` 且近 60 分钟负性占比 ≥ 0.8；退回 `load < 55 且占比 < 0.5`
+- 焦虑样：`load ≥ 75` 且占比 ≥ 0.7；退回 `< 50`
+- 精神病样：`sensitization ≥ 85` 且 `load ≥ 90`；退回 `sens < 60 且 load < 70`
 
 **敏化**：高唤醒负性心情每 10 分钟 +0.3，7 天半衰（τ=604800s）——长期反复应激会抬高后续反应。
 

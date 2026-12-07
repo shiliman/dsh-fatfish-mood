@@ -255,16 +255,16 @@ export function apply(ctx, config = {}) {
   // 状态滞回：进入阈值 > 退出阈值，psychosis 优先级最高。
   function nextMental(negShare) {
     const cur = state.mental
-    if (cur === 'psychosis') return (state.sensitization < 50 && state.load < 55) ? 'none' : 'psychosis'
-    if (cur === 'depressive') return (state.load < 45 && negShare < 0.35) ? 'none' : 'depressive'
-    if (cur === 'anxiety') return state.load < 40 ? 'none' : 'anxiety'
-    if (state.load >= 80 && state.sensitization >= 75) return 'psychosis'
-    if (state.load >= 65 && negShare >= 0.65) return 'depressive'
-    if (state.load >= 55 && negShare >= 0.6) return 'anxiety'
+    if (cur === 'psychosis') return (state.sensitization < 60 && state.load < 70) ? 'none' : 'psychosis'
+    if (cur === 'depressive') return (state.load < 55 && negShare < 0.5) ? 'none' : 'depressive'
+    if (cur === 'anxiety') return state.load < 50 ? 'none' : 'anxiety'
+    if (state.load >= 90 && state.sensitization >= 85) return 'psychosis'
+    if (state.load >= 85 && negShare >= 0.8) return 'depressive'
+    if (state.load >= 75 && negShare >= 0.7) return 'anxiety'
     return 'none'
   }
 
-  // 累积负荷：负性心情按 loadRate 加、正性减；保护值压低增速；6h 自然回落。
+  // 累积负荷：负性心情按 loadRate 加、正性减；保护值压低增速；24h 自然回落。
   // 敏化只在高唤醒负性（arousal>=0.6 且 valence<0）时累积，7 天回落。
   function tick(now = Date.now()) {
     const dt = Math.max(0, (now - state.lastTick) / 1000)
@@ -276,7 +276,7 @@ export function apply(ctx, config = {}) {
     const scale = clamp(state.intensity, 0, 100) / 100
     const guard = 1 - clamp(state.protect, 0, 100) / 200
     state.load = clamp(state.load + rate * scale * guard * (dt / 3600), 0, 100)
-    state.load *= Math.exp(-dt / 21600)
+    state.load *= Math.exp(-dt / 86400)
     const highArousalNeg = Boolean(m && Number(m.arousal) >= 0.6 && Number(m.valence) < 0)
     if (highArousalNeg) state.sensitization = clamp(state.sensitization + 0.3 * (dt / 600) * scale, 0, 100)
     state.sensitization *= Math.exp(-dt / 604800)
