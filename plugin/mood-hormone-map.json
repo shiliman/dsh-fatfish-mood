@@ -64,7 +64,7 @@
       "why": "目标导向的紧张-正性。"
     },
     {
-      "id": "sad", "label": "难过", "en": "sad", "quadrant": "low-", "valence": -0.7, "arousal": 0.25, "loadRate": 3,
+      "id": "sad", "label": "难过", "en": "sad", "quadrant": "low-", "valence": -0.7, "arousal": 0.25, "loadRate": 5,
       "effects": [
         { "hormone": "cortisol", "delta": 6, "tauSec": 900, "grade": "B", "refs": ["34920399", "28578301"], "why": "抑郁与皮质醇升高/斜率变平。" },
         { "hormone": "t4", "delta": -2, "tauSec": 900, "grade": "C", "refs": [], "why": "低 T3/T4 综合征方向外推，证据弱。" }
@@ -72,7 +72,7 @@
       "why": "低落。"
     },
     {
-      "id": "lonely", "label": "孤独", "en": "lonely", "quadrant": "low-", "valence": -0.6, "arousal": 0.3, "loadRate": 3,
+      "id": "lonely", "label": "孤独", "en": "lonely", "quadrant": "low-", "valence": -0.6, "arousal": 0.3, "loadRate": 5,
       "effects": [
         { "hormone": "cortisol", "delta": 5, "tauSec": 900, "grade": "B", "refs": ["29152761"], "why": "孤独与急性应激反应增强的系统综述。" }
       ],

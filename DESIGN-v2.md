@@ -84,7 +84,7 @@
 | anxious | +6 | affectionate | −4 |
 | angry / frustrated | +5 | happy | −3 |
 | guilty / ashamed | +4 | content | −3 |
-| sad / lonely | +3 | proud | −2 |
+| sad / lonely | +5 | proud | −2 |
 | tired | +2 | excited | −1 |
 | bored | +1 | drowsy | −3 |
 | eager | +1 | | |
