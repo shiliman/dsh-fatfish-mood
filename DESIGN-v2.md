@@ -108,9 +108,9 @@ load  = clamp(load, 0, 100)
 
 | 状态 | 进入条件 | 退出条件 | 激素后果（endocrine 侧） |
 |---|---|---|---|
-| 抑郁样 depressive | load ≥ 55 且 60 分钟内负性心情占比 ≥ 0.6 | load < 40 持续 6h | 皮质醇 +8 (τ1800)、T4 −3、睾酮 −3、瘦素 +3 |
-| 焦虑样 anxiety | load ≥ 45 且 anxious/overwhelmed 占比 ≥ 0.5 | load < 35 持续 3h | CRH +5、ACTH +4、肾上腺素 +5 |
-| 精神病样 psychosis-like | sensitization ≥ 60 且 load ≥ 70 | sensitization < 40 且 load < 50 | 多巴胺 +12 (τ600)、皮质醇 +4 |
+| 抑郁样 depressive | load ≥ 65 且 60 分钟内负性心情占比 ≥ 0.65 | load < 45 且占比 < 0.35 持续 6h | 皮质醇 +8 (τ1800)、T4 −3、睾酮 −3、瘦素 +3 |
+| 焦虑样 anxiety | load ≥ 55 且 anxious/overwhelmed 占比 ≥ 0.6 | load < 40 持续 3h | CRH +5、ACTH +4、肾上腺素 +5 |
+| 精神病样 psychosis-like | sensitization ≥ 75 且 load ≥ 80 | sensitization < 50 且 load < 55 | 多巴胺 +12 (τ600)、皮质醇 +4 |
 
 **敏化 sensitization（0–100）**：高唤醒负性情绪（anxious/angry/frustrated/overwhelmed）每次持续 10 分钟 +0.3，正常心情时以 τ=7 天回落。
 

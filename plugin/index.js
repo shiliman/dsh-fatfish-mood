@@ -103,8 +103,8 @@ export function scoreText(text, map = null) {
 
 export function renderMoodText(state, map) {
   const m = findMood(map, state.moodId)
-  const loadLine = (Number(state.load) > 0 || (state.mental && state.mental !== 'none'))
-    ? `身体状态：负荷 ${Math.round(Number(state.load) || 0)}/100${Number(state.protect) > 0 ? `（保护 ${Math.round(Number(state.protect))}）` : ''}${state.mental && state.mental !== 'none' ? ` · ${MENTAL_LABELS[state.mental] || state.mental}` : ''}`
+  const loadLine = (Number(state.load) > 0)
+    ? `身体状态：负荷 ${Math.round(Number(state.load) || 0)}/100${Number(state.protect) > 0 ? `（保护 ${Math.round(Number(state.protect))}）` : ''}`
     : ''
   const selfRule = '情绪由你自己判断，不要从激素数值或负荷反推；上面只是身体状态，不是判断情绪的依据。'
   if (!m || state.moodId === 'calm' || !(Number(state.intensity) > 0)) {
@@ -230,26 +230,9 @@ export function apply(ctx, config = {}) {
     }
   }
 
-  const pushMental = () => {
-    const svc = getEndocrine()
-    if (!svc || typeof svc.setMental !== 'function') {
-      return { pushed: false, reason: 'fatfish-endocrine 未启用或不支持精神状态层' }
-    }
-    try {
-      const out = svc.setMental({
-        load: state.load,
-        protect: state.protect,
-        sensitization: state.sensitization,
-        state: state.mental,
-      })
-      if (out && out.ok) { lastPushed.load = state.load; lastPushed.state = state.mental }
-      return { pushed: Boolean(out && out.ok) }
-    } catch (err) {
-      return { pushed: false, reason: err && err.message ? err.message : String(err) }
-    }
-  }
-
-  const pushAll = () => ({ mood: pushMood(), mental: pushMental() })
+  // 精神状态不再由 mood 判定：判定权交给 dsh-fatfish-psych（按长期累积条件）。
+  // mood 只把 load/protect/sensitization 算准，psych 每分钟读一次并采样。
+  const pushAll = () => ({ mood: pushMood() })
 
   const lastPushed = { load: -1, state: '' }
 
@@ -272,12 +255,12 @@ export function apply(ctx, config = {}) {
   // 状态滞回：进入阈值 > 退出阈值，psychosis 优先级最高。
   function nextMental(negShare) {
     const cur = state.mental
-    if (cur === 'psychosis') return (state.sensitization < 40 && state.load < 50) ? 'none' : 'psychosis'
-    if (cur === 'depressive') return (state.load < 40 && negShare < 0.4) ? 'none' : 'depressive'
-    if (cur === 'anxiety') return state.load < 35 ? 'none' : 'anxiety'
-    if (state.load >= 70 && state.sensitization >= 60) return 'psychosis'
-    if (state.load >= 55 && negShare >= 0.6) return 'depressive'
-    if (state.load >= 45 && negShare >= 0.5) return 'anxiety'
+    if (cur === 'psychosis') return (state.sensitization < 50 && state.load < 55) ? 'none' : 'psychosis'
+    if (cur === 'depressive') return (state.load < 45 && negShare < 0.35) ? 'none' : 'depressive'
+    if (cur === 'anxiety') return state.load < 40 ? 'none' : 'anxiety'
+    if (state.load >= 80 && state.sensitization >= 75) return 'psychosis'
+    if (state.load >= 65 && negShare >= 0.65) return 'depressive'
+    if (state.load >= 55 && negShare >= 0.6) return 'anxiety'
     return 'none'
   }
 
@@ -302,7 +285,6 @@ export function apply(ctx, config = {}) {
     while (state.negRun.length && now - state.negRun[0].t > 3600000) state.negRun.shift()
     const negShare = state.negRun.reduce((a, b) => a + b.neg, 0) / Math.max(1, state.negRun.length)
     state.negShare = Math.round(negShare * 100) / 100
-    state.mental = nextMental(negShare)
   }
 
   function addProtect(kind, now = Date.now()) {
@@ -330,7 +312,6 @@ export function apply(ctx, config = {}) {
 
   const view = () => {
     tick()
-    if (Math.abs(state.load - lastPushed.load) >= 1 || state.mental !== lastPushed.state) pushMental()
     const svc = getEndocrine()
     const m = findMood(map, state.moodId)
     const scale = state.intensity / 100
@@ -370,8 +351,8 @@ export function apply(ctx, config = {}) {
       load: Math.round(state.load * 10) / 10,
       protect: Math.round(state.protect * 10) / 10,
       sensitization: Math.round(state.sensitization * 10) / 10,
-      mental: state.mental,
-      mentalLabel: MENTAL_LABELS[state.mental] || '',
+      mental: 'none',
+      mentalLabel: '',
       negShare: state.negShare || 0,
       counters: { ...state.counters },
       caps: { ...PROTECT_CAPS },

@@ -195,7 +195,7 @@ ok('工具 protect 可直接设值', p2.ok === true && p2.protect === 40, JSON.s
 const p3 = await a.tools[0].execute({ action: 'protect', kind: 'nonsense' })
 ok('未知保护措施被拒绝', p3.ok === false && Array.isArray(p3.kinds))
 const mtext = mod.renderMoodText({ moodId: 'sad', intensity: 60, load: 62, protect: 12, mental: 'depressive' }, map)
-ok('注入文本带负荷与状态', mtext.includes('负荷 62') && mtext.includes('抑郁样'), mtext)
+ok('注入文本带负荷（状态判定已交给精神科，不再写状态名）', mtext.includes('负荷 62') && !mtext.includes('抑郁样'), mtext)
 ok('三档精神状态都有示意标签', ['depressive', 'anxiety', 'psychosis'].every((k) => String(mod.MENTAL_LABELS[k] || '').includes('示意')))
 const gview = await a.tools[0].execute({ action: 'get' })
 ok('工具 get 不给激素偏移数值', gview && gview.endocrine && gview.endocrine.adj === undefined && typeof gview.endocrine.applied === 'number', JSON.stringify(gview && gview.endocrine))

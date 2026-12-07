@@ -23,7 +23,7 @@ plugin/
   mood-hormone-map.json  参数表（与仓库根的副本一致）
   locale/zh.json en.json
   cordis.patch.yml       injectPrompt:false、route:/fatfish-mood
-  test/selfcheck.mjs     55 项
+  test/selfcheck.mjs     69 项
   docs/DETAIL.md
 ```
 
@@ -124,9 +124,9 @@ plugin_manager remove_bundle target=dsh-fatfish-mood
 **累积负荷**：`load += loadRate(mood) * intensity/100 * (1 - protect/200) * dt/3600`，6 小时无输入时按 τ=21600s 回落到 0。负性心情 rate 3–7 / 小时，正性 −1 ~ −4。
 
 **精神状态**（三档，全部标「示意」，不是诊断）：
-- 抑郁样：`load ≥ 55` 且近 60 分钟负性占比 ≥ 0.6；退回 `load < 40`
-- 焦虑样：`load ≥ 45` 且占比 ≥ 0.5；退回 `< 35`
-- 精神病样：`sensitization ≥ 60` 且 `load ≥ 70`；退回 `sens < 40 且 load < 50`
+- 抑郁样：`load ≥ 65` 且近 60 分钟负性占比 ≥ 0.65；退回 `load < 45 且占比 < 0.35`
+- 焦虑样：`load ≥ 55` 且占比 ≥ 0.6；退回 `< 40`
+- 精神病样：`sensitization ≥ 75` 且 `load ≥ 80`；退回 `sens < 50 且 load < 55`
 
 **敏化**：高唤醒负性心情每 10 分钟 +0.3，7 天半衰（τ=604800s）——长期反复应激会抬高后续反应。
 
